@@ -165,6 +165,9 @@ def get_urls(prompt):
 
     >>> get_urls("fetch https://example.com and http://example.org/docs.")
     ['https://example.com', 'http://example.org/docs']
+
+    >>> get_urls("read deck.md\\n")
+    []
     """
 
     return [u.rstrip(".,;:!?)]}") for u in re.findall(r"https?://\S+", prompt)]
