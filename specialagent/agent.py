@@ -136,7 +136,7 @@ def get_skills():
     }
 
 
-def is_small_text_file(path, maxlen=10000):
+def is_small_text_file(path, maxlen=32000):
     """
     Return length of text file or -1 if file is not plain text
 
