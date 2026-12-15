@@ -150,9 +150,7 @@ def fetch(url):
             plain = re.sub(r"\n\n\n+", "\n\n", plain)
             return plain.strip()
 
-    request = Request(
-        url, headers={"User-Agent": "Mozilla/5.0 (compatible; specialagent)"}
-    )
+    request = Request(url, headers={"User-Agent": "specialagent/0"})
 
     with urlopen(request, timeout=15) as response:
         content_type = response.headers.get_content_type()
