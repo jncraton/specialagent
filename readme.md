@@ -54,3 +54,7 @@ export LLM_API_KEY=your-api-key-here
 export LLM_REASONING_EFFORT=high
 export LLM_MODEL=gemma-4-31b-it
 ```
+
+## Resources
+
+- [ToolMinimize: Auditing and Rewriting LLM Agent Tool Calls to Minimize Privacy Exposure](https://arxiv.org/html/2608.24957v1)
