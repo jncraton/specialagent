@@ -58,3 +58,4 @@ export LLM_MODEL=gemma-4-31b-it
 ## Resources
 
 - [ToolMinimize: Auditing and Rewriting LLM Agent Tool Calls to Minimize Privacy Exposure](https://arxiv.org/html/2608.24957v1)
+- [Beyond Prompts: Measuring and Optimizing LLM Tool-Agent Harnesses](https://arxiv.org/html/2609.05736v2)
