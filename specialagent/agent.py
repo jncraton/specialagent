@@ -3,6 +3,7 @@ import os
 import re
 import subprocess
 import time
+import urllib.request
 from inspect import signature
 from pathlib import Path
 from contextlib import suppress
@@ -34,8 +35,6 @@ def describe_tools():
 
 
 def call_model(messages):
-    import urllib.request
-
     payload = {
         "model": os.environ.get("LLM_MODEL", ""),
         "messages": messages,
