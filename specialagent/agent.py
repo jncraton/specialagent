@@ -60,6 +60,7 @@ def call_model(messages):
     print(f"Prompt {os.environ.get('LLM_MODEL', 'LLM')} with {len(req.data)} bytes...")
 
     for delay in range(20):
+        time.sleep(delay)
         try:
             with urllib.request.urlopen(req) as response:
                 res_data = json.load(response)
@@ -68,7 +69,6 @@ def call_model(messages):
                 return res_data["choices"][0]["message"]
         except urllib.error.HTTPError as e:
             print(f"HTTPError {e.code}: {e.read().decode()}")
-        time.sleep(delay)
 
 
 def run_tool(name, args, identifier):
