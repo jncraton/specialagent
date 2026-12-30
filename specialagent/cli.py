@@ -3,7 +3,7 @@ import argparse
 from .agent import agent
 
 
-def main(argv) -> int:
+def main(argv=None) -> int:
     parser = argparse.ArgumentParser(
         prog="specialagent",
         description="",
