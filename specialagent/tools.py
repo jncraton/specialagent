@@ -13,6 +13,7 @@ def exec(command):
         result = subprocess.run(
             command,
             shell=True,
+            check=False,
             stdout=subprocess.PIPE,
             stderr=subprocess.STDOUT,
             text=True,
