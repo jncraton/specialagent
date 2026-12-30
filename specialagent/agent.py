@@ -29,7 +29,7 @@ def describe_tools():
                 "required": list(signature(fn).parameters),
             },
         }
-        for fn in map(lambda f: getattr(tools, f), dir(tools))
+        for fn in (getattr(tools, f) for f in dir(tools))
         if callable(fn)
     ]
 
