@@ -1,10 +1,9 @@
 import argparse
-from typing import Sequence
 
 from .agent import agent
 
 
-def main(argv: Sequence[str] | None = None) -> int:
+def main(argv) -> int:
     parser = argparse.ArgumentParser(
         prog="specialagent",
         description="",
