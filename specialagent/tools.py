@@ -67,20 +67,22 @@ def fetch(url):
 
     class ParagraphExtractor(HTMLParser):
         ignore = ("script", "style", "header", "footer", "form", "nav", "svg", "aside")
-        ignore_attrs = frozenset({
-            ("role", "navigation"),
-            ("class", "noprint"),
-            # Mostly Wikimedia specific
-            ("id", "catlinks"),
-            ("aria-labelledby", "Notes"),
-            ("aria-labelledby", "See_also"),
-            ("aria-labelledby", "Further_reading"),
-            ("aria-labelledby", "External_links"),
-            ("aria-labelledby", "Sources"),
-            ("aria-labelledby", "References"),
-            ("class", "mw-editsection"),
-            ("rel", "dc:references"),
-        })
+        ignore_attrs = frozenset(
+            {
+                ("role", "navigation"),
+                ("class", "noprint"),
+                # Mostly Wikimedia specific
+                ("id", "catlinks"),
+                ("aria-labelledby", "Notes"),
+                ("aria-labelledby", "See_also"),
+                ("aria-labelledby", "Further_reading"),
+                ("aria-labelledby", "External_links"),
+                ("aria-labelledby", "Sources"),
+                ("aria-labelledby", "References"),
+                ("class", "mw-editsection"),
+                ("rel", "dc:references"),
+            }
+        )
         blocks = ("section", "div", "p", "li", "dt", "pre", "tr")
 
         def __init__(self):
